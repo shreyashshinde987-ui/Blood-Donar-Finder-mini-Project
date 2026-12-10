@@ -1,0 +1,38 @@
+donor_code,age,city,blood_group,last_donation_date,available,consent_given,days_since_last,eligible,reason
+DON001,24,Pune,A+,2026-05-19,YES,YES,200.0,True,Eligible
+DON002,31,Pune,A+,2026-11-15,YES,YES,20.0,False,Donated recently
+DON003,28,Pune,A-,2026-07-08,YES,YES,150.0,True,Eligible
+DON004,40,Pune,B+,,YES,YES,,True,Eligible
+DON005,22,Pune,B+,2026-09-01,YES,YES,95.0,True,Eligible
+DON006,35,Pune,B-,2026-02-08,YES,YES,300.0,True,Eligible
+DON007,29,Pune,AB+,2026-08-07,YES,YES,120.0,True,Eligible
+DON008,45,Pune,AB-,,YES,YES,,True,Eligible
+DON009,26,Pune,O+,2026-08-27,YES,YES,100.0,True,Eligible
+DON010,33,Pune,O+,2026-11-25,YES,YES,10.0,False,Donated recently
+DON011,38,Pune,O-,2026-06-08,YES,YES,180.0,True,Eligible
+DON012,27,Pune,O-,2026-10-06,YES,YES,60.0,False,Donated recently
+DON013,30,Mumbai,A+,2026-03-30,YES,YES,250.0,True,Eligible
+DON014,23,Mumbai,A+,,NO,YES,,False,Marked unavailable
+DON015,41,Mumbai,A-,2026-07-28,YES,YES,130.0,True,Eligible
+DON016,36,Mumbai,B+,2026-09-05,YES,YES,91.0,True,Eligible
+DON017,50,Mumbai,B+,2025-10-31,YES,NO,400.0,False,No consent
+DON018,25,Mumbai,B-,,YES,YES,,True,Eligible
+DON019,32,Mumbai,AB+,2026-05-09,YES,YES,210.0,True,Eligible
+DON020,44,Mumbai,AB-,2026-09-07,YES,YES,89.0,False,Donated recently
+DON021,21,Mumbai,O+,2026-07-18,YES,YES,140.0,True,Eligible
+DON022,37,Mumbai,O+,2025-07-23,YES,YES,500.0,True,Eligible
+DON023,29,Mumbai,O-,,YES,YES,,True,Eligible
+DON024,48,Mumbai,O-,2026-09-21,YES,YES,75.0,False,Donated recently
+DON025,34,Nagpur,A+,2026-06-28,YES,YES,160.0,True,Eligible
+DON026,27,Nagpur,A-,,YES,YES,,True,Eligible
+DON027,39,Nagpur,B+,2026-04-29,YES,YES,220.0,True,Eligible
+DON028,52,Nagpur,B-,2026-08-17,NO,YES,110.0,False,Marked unavailable
+DON029,26,Nagpur,AB+,,YES,YES,,True,Eligible
+DON030,31,Nagpur,AB-,2026-01-09,YES,YES,330.0,True,Eligible
+DON031,43,Nagpur,O+,2026-10-21,YES,YES,45.0,False,Donated recently
+DON032,28,Nagpur,O+,2026-06-18,YES,YES,170.0,True,Eligible
+DON033,35,Nagpur,O-,2026-03-20,YES,YES,260.0,True,Eligible
+DON034,24,Nagpur,A+,2026-11-05,YES,YES,30.0,False,Donated recently
+DON035,46,Pune,AB+,,YES,YES,,True,Eligible
+DON036,33,Mumbai,B-,2026-05-29,YES,YES,190.0,True,Eligible
+SH0943,21,Sangli,O-,2026-12-05,YES,YES,0.0,False,Donated recently

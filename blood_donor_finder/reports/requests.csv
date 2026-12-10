@@ -1,0 +1,6 @@
+request_id,request_date,patient_code,blood_group,city,units_needed,units_received,status
+1,2026-12-02,PAT001,O-,Pune,2,0,OPEN
+2,2026-12-03,PAT002,AB-,Mumbai,3,0,OPEN
+3,2026-11-25,PAT003,B+,Nagpur,1,1,FULFILLED
+4,2026-11-28,PAT004,A+,Pune,1,0,CANCELLED
+5,2026-12-05,DFV043,O-,Pune,3,0,OPEN
